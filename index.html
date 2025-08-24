@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+<meta name="facebook-domain-verification" content="xksxqh0atjl46i6dgidke8ig99w5ka" />
+<meta name="facebook-domain-verification" content="epwlrxv7jbswv4ap4dfs072yi3jt9p" />
+<meta name="facebook-domain-verification" content="ra4q5eltt0oa1waktq4u6ht94u353e" />
+<meta name="facebook-domain-verification" content="u4n8v88a8ndfxsf17mjcfd5k4bo29e" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Call Center Oxo - Servicios de Telemarketing en Mar del Plata</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Custom scrollbar for horizontal testimonial section */
+    .scrollbar-hide::-webkit-scrollbar {
+      display: none;
+    }
+    .scrollbar-hide {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+    
+    /* Hero background with overlay */
+    .hero-bg {
+      background: linear-gradient(135deg, #0f0f23 0%, #1a1a2e 25%, #16213e 50%, #0f3460 75%, #533483 100%);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-bg::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: 
+        radial-gradient(circle at 20% 80%, rgba(236, 72, 153, 0.15) 0%, transparent 50%),
+        radial-gradient(circle at 80% 20%, rgba(139, 92, 246, 0.15) 0%, transparent 50%),
+        radial-gradient(circle at 40% 40%, rgba(59, 130, 246, 0.1) 0%, transparent 50%);
+      animation: float 20s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      33% { transform: translateY(-20px) rotate(1deg); }
+      66% { transform: translateY(10px) rotate(-1deg); }
+    }
+
+    /* Animated geometric shapes */
+    .geometric-shapes {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      pointer-events: none;
+    }
+
+    .shape {
+      position: absolute;
+      opacity: 0.1;
+      animation: shapeFloat 15s linear infinite;
+    }
+
+    .shape:nth-child(1) {
+      width: 80px;
+      height: 80px;
+      background: linear-gradient(45deg, #ec4899, #8b5cf6);
+      border-radius: 20px;
+      top: 10%;
+      left: 10%;
+      animation-delay: 0s;
+    }
+
+    .shape:nth-child(2) {
+      width: 60px;
+      height: 60px;
+      background: linear-gradient(45deg, #8b5cf6, #3b82f6);
+      border-radius: 50%;
+      top: 20%;
+      right: 15%;
+      animation-delay: 3s;
+    }
+
+    .shape:nth-child(3) {
+      width: 100px;
+      height: 100px;
+      background: linear-gradient(45deg, #3b82f6, #ec4899);
+      clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+      bottom: 15%;
+      left: 20%;
+      animation-delay: 6s;
+    }
+
+    @keyframes shapeFloat {
+      0% { transform: translateY(0px) rotate(0deg); opacity: 0.1; }
+      50% { transform: translateY(-30px) rotate(180deg); opacity: 0.3; }
+      100% { transform: translateY(0px) rotate(360deg); opacity: 0.1; }
+    }
+
+    /* Floating particles */
+    .floating-particles {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .particle {
+      position: absolute;
+      width: 4px;
+      height: 4px;
+      background: linear-gradient(45deg, #ec4899, #8b5cf6);
+      border-radius: 50%;
+      animation: particleFloat 20s linear infinite;
+      opacity: 0.3;
+    }
+
+    .particle:nth-child(1) { left: 10%; animation-delay: 0s; }
+    .particle:nth-child(2) { left: 20%; animation-delay: 2s; }
+    .particle:nth-child(3) { left: 30%; animation-delay: 4s; }
+    .particle:nth-child(4) { left: 40%; animation-delay: 6s; }
+    .particle:nth-child(5) { left: 50%; animation-delay: 8s; }
+    .particle:nth-child(6) { left: 60%; animation-delay: 10s; }
+    .particle:nth-child(7) { left: 70%; animation-delay: 12s; }
+    .particle:nth-child(8) { left: 80%; animation-delay: 14s; }
+    .particle:nth-child(9) { left: 90%; animation-delay: 16s; }
+
+    @keyframes particleFloat {
+      0% { transform: translateY(100vh) scale(0); opacity: 0; }
+      10% { opacity: 0.3; }
+      90% { opacity: 0.3; }
+      100% { transform: translateY(-100px) scale(1); opacity: 0; }
+    }
+    
+    /* Professional card shadows */
+    .professional-card {
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+      transition: all 0.3s ease;
+    }
+    
+    .professional-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+    }
+
+    /* OXO gradient colors */
+    .oxo-gradient {
+      background: linear-gradient(135deg, #ec4899, #8b5cf6, #3b82f6);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .oxo-gradient-bg {
+      background: linear-gradient(135deg, #ec4899, #8b5cf6, #3b82f6);
+    }
+
+    .oxo-border {
+      border-color: #ec4899;
+    }
+
+    .oxo-accent {
+      color: #ec4899;
+    }
+
+    .oxo-accent-hover:hover {
+      color: #8b5cf6;
+    }
+  </style>
+</head>
+<body class="bg-black text-white font-sans leading-relaxed">
+  <div class="floating-particles">
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+  </div>
+
+  <!-- HEADER WITH HERO BACKGROUND -->
+  <header class="hero-bg text-white sticky top-0 z-30">
+    <div class="geometric-shapes">
+      <div class="shape"></div>
+      <div class="shape"></div>
+      <div class="shape"></div>
+    </div>
+    <div class="max-w-7xl mx-auto px-6 md:px-12 py-8 relative z-10">
+      <div class="flex flex-col md:flex-row items-center justify-between">
+        <div class="text-center md:text-left mb-6 md:mb-0">
+          <h1 class="text-4xl md:text-5xl font-extrabold tracking-wide oxo-gradient mb-2">Call Center Oxo</h1>
+          <p class="text-pink-300 italic text-lg md:text-xl">Conectando tu marca con el mundo</p>
+          <div class="mt-4 space-y-1 text-sm text-gray-200">
+            <p>📍 Coronel Suarez 379, Mar del Plata</p>
+            <p>📧 callcenteroxo@gmail.com</p>
+            <p>📞 +54 9 11 2560 9878</p>
+          </div>
+        </div>
+        <nav class="mt-4 md:mt-0">
+          <ul class="flex flex-wrap justify-center space-x-4 md:space-x-8 text-pink-400 text-lg font-semibold">
+            <li><a href="#empresa" class="hover:text-pink-300 transition duration-300">La Empresa</a></li>
+            <li><a href="#servicios" class="hover:text-pink-300 transition duration-300">Servicios</a></li>
+            <li><a href="#trayectoria" class="hover:text-pink-300 transition duration-300">Trayectoria</a></li>
+            <li><a href="#testimonios" class="hover:text-pink-300 transition duration-300">Testimonios</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-6 md:px-12 py-16 space-y-24">
+
+    <!-- LA EMPRESA -->
+    <section id="empresa" aria-labelledby="empresa-title" class="prose prose-lg max-w-none">
+      <div class="text-center mb-12">
+        <h2 id="empresa-title" class="text-4xl md:text-5xl font-bold mb-6 text-white">La Empresa</h2>
+        <div class="w-24 h-1 oxo-gradient-bg mx-auto"></div>
+      </div>
+      
+      <div class="grid md:grid-cols-2 gap-12 items-center">
+        <div class="space-y-6">
+          <p class="text-lg text-white leading-relaxed">
+            Call Center Oxo nació en 2019 en la ciudad de Mar del Plata con la visión clara de revolucionar el ámbito del telemarketing.
+            Desde sus inicios, nuestra empresa se enfocó en ofrecer soluciones integrales y humanas, posicionándose rápidamente como referente en el sector.
+          </p>
+          <p class="text-lg text-white leading-relaxed">
+            Nuestra historia está marcada por una constante innovación tecnológica y un profundo compromiso con el desarrollo humano. 
+            Entendemos que detrás de cada llamada, mensaje o campaña hay personas con necesidades y expectativas reales, 
+            y trabajamos para crear conexiones significativas que trasciendan la mera venta.
+          </p>
+          <p class="text-lg text-white leading-relaxed">
+            En Call Center Oxo, nuestros valores guían cada acción: la integridad en el trato, la excelencia en el servicio, la empatía con el cliente y la constante superación. 
+            Estos pilares nos permiten sostener relaciones duraderas y confiables con nuestros socios comerciales.
+          </p>
+        </div>
+        <div class="relative">
+          <div class="bg-gradient-to-br from-pink-500 via-purple-500 to-blue-500 p-1 rounded-2xl">
+            <div class="bg-gray-900 rounded-2xl p-8 h-80 flex flex-col justify-center items-center text-center relative overflow-hidden">
+              <!-- Animated background elements -->
+              <div class="absolute inset-0 opacity-10">
+                <div class="absolute top-4 left-4 w-20 h-20 bg-pink-400 rounded-full blur-xl"></div>
+                <div class="absolute bottom-4 right-4 w-16 h-16 bg-purple-400 rounded-full blur-xl"></div>
+                <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-32 h-32 bg-blue-400 rounded-full blur-2xl"></div>
+              </div>
+              
+              <!-- Icon and content -->
+              <div class="relative z-10">
+                <div class="w-24 h-24 mx-auto mb-6 bg-gradient-to-br from-pink-400 to-blue-500 rounded-2xl flex items-center justify-center shadow-2xl">
+                  <svg class="w-12 h-12 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path>
+                  </svg>
+                </div>
+                <h3 class="text-2xl font-bold text-white mb-3">Equipo Profesional</h3>
+                <p class="text-gray-300 text-sm leading-relaxed">
+                  Más de 50 agentes especializados en atención al cliente y ventas, capacitados constantemente en las últimas tecnologías y técnicas de comunicación.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="absolute -bottom-4 -right-4 oxo-gradient-bg text-white px-6 py-3 rounded-lg shadow-lg">
+            <p class="font-bold">Más de 5 años</p>
+            <p class="text-sm">de experiencia</p>
+          </div>
+        </div>
+      </div>
+      
+      <div class="mt-12 bg-gray-900 p-8 rounded-xl shadow-lg professional-card border border-pink-600">
+        <div class="grid md:grid-cols-2 gap-8">
+          <div>
+            <h3 class="text-2xl font-bold text-white mb-4">Nuestra Sede</h3>
+            <p class="text-lg text-white mb-4">
+              Nuestra sede principal está ubicada en <strong class="oxo-accent">Coronel Suarez 379, Mar del Plata</strong>, 
+              un espacio que combina una infraestructura moderna con un ambiente cálido que potencia la creatividad y el compromiso de nuestro equipo.
+            </p>
+          </div>
+          <div>
+            <h3 class="text-2xl font-bold text-white mb-4">Nuestra Misión</h3>
+            <p class="text-lg text-white">
+              Brindar servicios de telemarketing que impulsen negocios a través de estrategias efectivas, éticas y personalizadas, 
+              siempre respetando la diversidad cultural y las normativas locales, generando valor tanto para nuestros clientes como para la comunidad.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICIOS -->
+    <section id="servicios" aria-labelledby="servicios-title" class="max-w-none">
+      <div class="text-center mb-16">
+        <h2 id="servicios-title" class="text-4xl md:text-5xl font-bold mb-6 text-white">Servicios</h2>
+        <div class="w-24 h-1 oxo-gradient-bg mx-auto mb-8"></div>
+        <p class="text-xl text-gray-200 max-w-3xl mx-auto">Ofrecemos soluciones integrales de telemarketing para impulsar tu negocio al siguiente nivel</p>
+      </div>
+      
+      <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-3 max-w-7xl">
+        
+        <!-- Servicio 1 -->
+        <article class="bg-gray-900 rounded-xl p-8 shadow-lg professional-card border-l-4 border-pink-500 border-t-4 border-t-pink-500 hover:scale-105 transition-transform duration-300">
+          <div class="text-center mb-6">
+            <div class="w-20 h-20 mx-auto mb-4 bg-gradient-to-br from-pink-500 to-purple-600 rounded-2xl flex items-center justify-center shadow-lg">
+              <svg class="w-10 h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
+              </svg>
+            </div>
+            <h3 class="text-2xl font-bold text-white mb-3">Campañas de Ventas Outbound</h3>
+          </div>
+          <p class="text-gray-200 mb-4 text-center">Desarrollamos campañas personalizadas para promocionar y vender tus productos o servicios mediante llamadas salientes estratégicas.</p>
+          <ul class="list-disc list-inside space-y-2 text-white">
+            <li>Segmentación avanzada del público objetivo</li>
+            <li>Guiones personalizados orientados a conversiones</li>
+            <li>Monitoreo y análisis en tiempo real</li>
+            <li>Capacitación constante del equipo de agentes</li>
+          </ul>
+        </article>
+
+        <!-- Servicio 2 -->
+        <article class="bg-gray-900 rounded-xl p-8 shadow-lg professional-card border-l-4 border-purple-500 border-t-4 border-t-purple-500 hover:scale-105 transition-transform duration-300">
+          <div class="text-center mb-6">
+            <div class="w-20 h-20 mx-auto mb-4 bg-gradient-to-br from-purple-500 to-blue-600 rounded-2xl flex items-center justify-center shadow-lg">
+              <svg class="w-10 h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"></path>
+              </svg>
+            </div>
+            <h3 class="text-2xl font-bold text-white mb-3">Recepción y Atención Inbound</h3>
+          </div>
+          <p class="text-gray-200 mb-4 text-center">Atendemos a tus clientes con eficiencia y calidez atendiendo consultas, reclamos y solicitudes.</p>
+          <ul class="list-disc list-inside space-y-2 text-white">
+            <li>Atención 24/7 con turnos rotativos</li>
+            <li>Registro sistemático de casos</li>
+            <li>Soluciones rápidas y efectivas</li>
+            <li>Capacitación en atención al cliente y CRM</li>
+          </ul>
+        </article>
+
+        <!-- Servicio 3 -->
+        <article class="bg-gray-900 rounded-xl p-8 shadow-lg professional-card border-l-4 border-blue-500 border-t-4 border-t-blue-500 hover:scale-105 transition-transform duration-300">
+          <div class="text-center mb-6">
+            <div class="w-20 h-20 mx-auto mb-4 bg-gradient-to-br from-blue-500 to-pink-600 rounded-2xl flex items-center justify-center shadow-lg">
+              <svg class="w-10 h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path>
+              </svg>
+            </div>
+            <h3 class="text-2xl font-bold text-white mb-3">Encuestas y Estudios de Mercado</h3>
+          </div>
+          <p class="text-gray-200 mb-4 text-center">Recopilamos información precisa y útil para que tomes decisiones informadas y planes estratégicos efectivos.</p>
+          <ul class="list-disc list-inside space-y-2 text-white">
+            <li>Diseño a medida de encuestas</li>
+            <li>Recolección rápida y eficiente</li>
+            <li>Análisis estadísticos integrados</li>
+            <li>Reportes detallados y visuales</li>
+          </ul>
+        </article>
+
+        <!-- Servicio 4 -->
+        <article class="bg-gray-900 rounded-xl p-8 shadow-lg professional-card border-l-4 border-pink-500 border-t-4 border-t-pink-500 hover:scale-105 transition-transform duration-300">
+          <div class="text-center mb-6">
+            <div class="w-20 h-20 mx-auto mb-4 bg-gradient-to-br from-pink-500 to-purple-600 rounded-2xl flex items-center justify-center shadow-lg">
+              <svg class="w-10 h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+              </svg>
+            </div>
+            <h3 class="text-2xl font-bold text-white mb-3">Generación y Calificación de Leads</h3>
+          </div>
+          <p class="text-gray-200 mb-4 text-center">Impulsamos tu pipeline comercial con leads calificados y seguimientos personalizados que elevan la tasa de conversión.</p>
+          <ul class="list-disc list-inside space-y-2 text-white">
+            <li>Captura multi-canal</li>
+            <li>Calificación detallada basada en criterios definidos</li>
+            <li>Seguimiento constante hasta el cierre</li>
+            <li>Integración con CRM y sistemas internos</li>
+          </ul>
+        </article>
+
+        <!-- Servicio 5 -->
+        <article class="bg-gray-900 rounded-xl p-8 shadow-lg professional-card border-l-4 border-purple-500 border-t-4 border-t-purple-500 hover:scale-105 transition-transform duration-300">
+          <div class="text-center mb-6">
+            <div class="w-20 h-20 mx-auto mb-4 bg-gradient-to-br from-purple-500 to-blue-600 rounded-2xl flex items-center justify-center shadow-lg">
+              <svg class="w-10 h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path>
+              </svg>
+            </div>
+            <h3 class="text-2xl font-bold text-white mb-3">Consultoría en Estrategias de Telemarketing</h3>
+          </div>
+          <p class="text-gray-200 mb-4 text-center">Asesoramos para optimizar tus procesos, mejorar resultados y aprovechar al máximo las tecnologías disponibles en telemarketing.</p>
+          <ul class="list-disc list-inside space-y-2 text-white">
+            <li>Análisis integral de performance actual</li>
+            <li>Diseño de estrategias adaptadas a tu mercado</li>
+            <li>Implementación tecnológica recomendada</li>
+            <li>Formación para equipos internos</li>
+          </ul>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- TRAYECTORIA -->
+    <section id="trayectoria" aria-labelledby="trayectoria-title" class="max-w-4xl mx-auto">
+      <div class="text-center mb-16">
+        <h2 id="trayectoria-title" class="text-4xl md:text-5xl font-bold mb-6 text-white">Trayectoria</h2>
+        <div class="w-24 h-1 oxo-gradient-bg mx-auto mb-8"></div>
+      </div>
+      
+      <div class="bg-gray-900 rounded-xl p-8 shadow-lg professional-card border border-pink-600 relative overflow-hidden">
+        <!-- Animated background elements -->
+        <div class="absolute inset-0 opacity-5">
+          <div class="absolute top-0 left-0 w-32 h-32 bg-pink-500 rounded-full blur-3xl"></div>
+          <div class="absolute bottom-0 right-0 w-40 h-40 bg-purple-500 rounded-full blur-3xl"></div>
+        </div>
+        
+        <div class="space-y-8 relative z-10">
+          <div class="flex items-start space-x-4 group hover:scale-105 transition-transform duration-300">
+            <div class="oxo-gradient-bg text-white rounded-full w-16 h-16 flex items-center justify-center font-bold text-xl flex-shrink-0 shadow-lg group-hover:shadow-2xl transition-shadow duration-300">2019</div>
+            <div>
+              <h3 class="text-xl font-bold text-white mb-2 group-hover:text-pink-300 transition-colors duration-300">Fundación</h3>
+              <p class="text-white">Call Center Oxo comenzó como una empresa especializada en servicios de telecomunicación en Mar del Plata, con el objetivo de profesionalizar el telemarketing en la región.</p>
+            </div>
+          </div>
+          
+          <div class="flex items-start space-x-4 group hover:scale-105 transition-transform duration-300">
+            <div class="oxo-gradient-bg text-white rounded-full w-16 h-16 flex items-center justify-center font-bold text-xl flex-shrink-0 shadow-lg group-hover:shadow-2xl transition-shadow duration-300">2020</div>
+            <div>
+              <h3 class="text-xl font-bold text-white mb-2 group-hover:text-purple-300 transition-colors duration-300">Expansión Tecnológica</h3>
+              <p class="text-white">Incorporamos tecnologías de vanguardia como sistemas de CRM, software de automatización de llamadas y análisis de big data.</p>
+            </div>
+          </div>
+          
+          <div class="flex items-start space-x-4 group hover:scale-105 transition-transform duration-300">
+            <div class="oxo-gradient-bg text-white rounded-full w-16 h-16 flex items-center justify-center font-bold text-xl flex-shrink-0 shadow-lg group-hover:shadow-2xl transition-shadow duration-300">2022</div>
+            <div>
+              <h3 class="text-xl font-bold text-white mb-2 group-hover:text-blue-300 transition-colors duration-300">Sistema de Evaluación</h3>
+              <p class="text-white">Implementamos nuestro sistema interno de evaluación de desempeño que mejoró un 35% la calidad del contacto.</p>
+            </div>
+          </div>
+          
+          <div class="flex items-start space-x-4 group hover:scale-105 transition-transform duration-300">
+            <div class="oxo-gradient-bg text-white rounded-full w-16 h-16 flex items-center justify-center font-bold text-xl flex-shrink-0 shadow-lg group-hover:shadow-2xl transition-shadow duration-300">2024</div>
+            <div>
+              <h3 class="text-xl font-bold text-white mb-2 group-hover:text-pink-300 transition-colors duration-300">Visión Futura</h3>
+              <p class="text-white">Seguimos liderando el sector del telemarketing en Mar del Plata y Argentina, ampliando nuestra presencia internacional.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIOS -->
+    <section id="testimonios" aria-labelledby="testimonios-title" class="max-w-none">
+      <div class="text-center mb-16">
+        <h2 id="testimonios-title" class="text-4xl md:text-5xl font-bold mb-6 text-white">Testimonios</h2>
+        <div class="w-24 h-1 oxo-gradient-bg mx-auto mb-8"></div>
+        <p class="text-xl text-gray-200 max-w-3xl mx-auto">Lo que dicen nuestros clientes sobre nuestros servicios</p>
+      </div>
+      
+      <div class="flex space-x-6 overflow-x-auto scrollbar-hide max-w-7xl px-6 md:px-0 py-4">
+
+        <article class="min-w-[350px] md:min-w-[400px] bg-gray-900 rounded-xl p-8 shadow-lg professional-card border-t-4 border-pink-500 hover:scale-105 transition-transform duration-300">
+          <div class="flex items-start space-x-4 mb-6">
+            <div class="w-16 h-16 rounded-full border-4 border-pink-400 flex-shrink-0 bg-gradient-to-br from-pink-500 to-purple-600 flex items-center justify-center text-white font-bold text-xl">
+              LF
+            </div>
+            <div>
+              <h4 class="font-bold text-white text-lg">Lucas Fernández</h4>
+              <p class="text-pink-400 text-sm font-semibold">Gerente Comercial</p>
+              <p class="text-gray-200 text-sm">Viveros Mar del Plata S.A.</p>
+            </div>
+          </div>
+          <p class="italic text-white text-lg leading-relaxed">"Gracias a Call Center Oxo, nuestras ventas fueron un 45% mayores durante el último trimestre. Su equipo es profesional y muy dedicado."</p>
+        </article>
+
+        <article class="min-w-[350px] md:min-w-[400px] bg-gray-900 rounded-xl p-8 shadow-lg professional-card border-t-4 border-purple-500 hover:scale-105 transition-transform duration-300">
+          <div class="flex items-start space-x-4 mb-6">
+            <div class="w-16 h-16 rounded-full border-4 border-purple-400 flex-shrink-0 bg-gradient-to-br from-purple-500 to-blue-600 flex items-center justify-center text-white font-bold text-xl">
+              MG
+            </div>
+            <div>
+              <h4 class="font-bold text-white text-lg">Martina Gómez</h4>
+              <p class="text-purple-400 text-sm font-semibold">Directora de Marketing</p>
+              <p class="text-gray-200 text-sm">Innovatek Mar del Plata</p>
+            </div>
+          </div>
+          <p class="italic text-white text-lg leading-relaxed">"El servicio de atención al cliente inbound es insuperable. Nuestra satisfacción como empresa ha crecido exponencialmente."</p>
+        </article>
+
+        <article class="min-w-[350px] md:min-w-[400px] bg-gray-900 rounded-xl p-8 shadow-lg professional-card border-t-4 border-blue-500 hover:scale-105 transition-transform duration-300">
+          <div class="flex items-start space-x-4 mb-6">
+            <div class="w-16 h-16 rounded-full border-4 border-blue-400 flex-shrink-0 bg-gradient-to-br from-blue-500 to-pink-600 flex items-center justify-center text-white font-bold text-xl">
+              DR
+            </div>
+            <div>
+              <h4 class="font-bold text-white text-lg">Diego Ramírez</h4>
+              <p class="text-blue-400 text-sm font-semibold">CEO</p>
+              <p class="text-gray-200 text-sm">Comercial Express MDP</p>
+            </div>
+          </div>
+          <p class="italic text-white text-lg leading-relaxed">"La consultoría estratégica nos permitió ahorrar costos significativos y mejorar la eficacia en nuestras campañas."</p>
+        </article>
+
+        <article class="min-w-[350px] md:min-w-[400px] bg-gray-900 rounded-xl p-8 shadow-lg professional-card border-t-4 border-pink-500 hover:scale-105 transition-transform duration-300">
+          <div class="flex items-start space-x-4 mb-6">
+            <div class="w-16 h-16 rounded-full border-4 border-pink-400 flex-shrink-0 bg-gradient-to-br from-pink-500 to-purple-600 flex items-center justify-center text-white font-bold text-xl">
+              ST
+            </div>
+            <div>
+              <h4 class="font-bold text-white text-lg">Sofía Torres</h4>
+              <p class="text-pink-400 text-sm font-semibold">Jefa de Ventas</p>
+              <p class="text-gray-200 text-sm">ServiTec Mar del Plata</p>
+            </div>
+          </div>
+          <p class="italic text-white text-lg leading-relaxed">"La generación de leads calificados ha transformado nuestro embudo de ventas y mejorado la conexión con potenciales clientes."</p>
+        </article>
+
+        <article class="min-w-[350px] md:min-w-[400px] bg-gray-900 rounded-xl p-8 shadow-lg professional-card border-t-4 border-purple-500 hover:scale-105 transition-transform duration-300">
+          <div class="flex items-start space-x-4 mb-6">
+            <div class="w-16 h-16 rounded-full border-4 border-purple-400 flex-shrink-0 bg-gradient-to-br from-purple-500 to-blue-600 flex items-center justify-center text-white font-bold text-xl">
+              JM
+            </div>
+            <div>
+              <h4 class="font-bold text-white text-lg">Juan Martínez</h4>
+              <p class="text-purple-400 text-sm font-semibold">Analista de Mercados</p>
+              <p class="text-gray-200 text-sm">AgroIndustria Mar del Plata</p>
+            </div>
+          </div>
+          <p class="italic text-white text-lg leading-relaxed">"Participar en encuestas de mercado con Call Center Oxo nos ha permitido obtener información clave para mejorar nuestros productos."</p>
+        </article>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-gray-900 text-white py-16 mt-24">
+    <div class="max-w-7xl mx-auto px-6 md:px-12">
+      <div class="grid md:grid-cols-3 gap-8 mb-12">
+        <div>
+          <h3 class="text-2xl font-bold oxo-accent mb-4">Call Center Oxo</h3>
+          <p class="text-gray-200 mb-4">Más de 5 años conectando marcas con el mundo a través del telemarketing profesional.</p>
+                      <div class="flex space-x-4">
+              <a href="#" class="text-pink-400 hover:text-pink-300 transition">
+                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/></svg>
+              </a>
+              <a href="#" class="text-purple-400 hover:text-purple-300 transition">
+                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M22.46 6c-.77.35-1.6.58-2.46.69.88-.53 1.56-1.37 1.88-2.38-.83.5-1.75.85-2.72 1.05C18.37 4.5 17.26 4 16 4c-2.35 0-4.27 1.92-4.27 4.29 0 .34.04.67.11.98C8.28 9.09 5.11 7.38 3 4.79c-.37.63-.58 1.37-.58 2.15 0 1.49.75 2.81 1.91 3.56-.71 0-1.37-.2-1.95-.5v.03c0 2.08 1.48 3.82 3.44 4.21a4.22 4.22 0 0 1-1.93.07 4.28 4.28 0 0 0 4 2.98 8.521 8.521 0 0 1-5.33 1.84c-.34 0-.68-.02-1.02-.06C3.44 20.29 5.7 21 8.12 21 16 21 20.33 14.46 20.33 8.79c0-.19 0-.37-.01-.56.84-.6 1.56-1.36 2.14-2.23z"/></svg>
+              </a>
+              <a href="#" class="text-blue-400 hover:text-blue-300 transition">
+                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              </a>
+            </div>
+        </div>
+        
+        <div>
+          <h4 class="text-xl font-bold oxo-accent mb-4">Información de Contacto</h4>
+          <div class="space-y-3 text-gray-200">
+            <div class="flex items-center space-x-3">
+              <svg class="w-5 h-5 text-pink-400" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"/></svg>
+              <span>Coronel Suarez 379, Mar del Plata</span>
+            </div>
+            <div class="flex items-center space-x-3">
+              <svg class="w-5 h-5 text-purple-400" fill="currentColor" viewBox="0 0 20 20"><path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"/><path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"/></svg>
+              <a href="mailto:callcenteroxo@gmail.com" class="hover:text-purple-300 transition">callcenteroxo@gmail.com</a>
+            </div>
+            <div class="flex items-center space-x-3">
+              <svg class="w-5 h-5 text-blue-400" fill="currentColor" viewBox="0 0 20 20"><path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.64 1.548a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/></svg>
+              <a href="tel:+5491125609878" class="hover:text-blue-300 transition">+54 9 11 2560 9878</a>
+            </div>
+          </div>
+        </div>
+        
+        <div>
+          <h4 class="text-xl font-bold oxo-accent mb-4">Horarios de Atención</h4>
+          <div class="space-y-2 text-gray-200">
+            <p><strong>Lunes a Viernes:</strong> 8:00 - 18:00</p>
+            <p><strong>Sábados:</strong> 9:00 - 13:00</p>
+            <p><strong>Domingos:</strong> Cerrado</p>
+          </div>
+        </div>
+      </div>
+      
+      <div class="border-t border-gray-700 pt-8 text-center">
+        <p class="text-pink-300 mb-2">Call Center Oxo - CUIL 20-39288696-7</p>
+        <p class="text-pink-300">© 2024 Todos los derechos reservados</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
